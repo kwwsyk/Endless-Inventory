@@ -2,6 +2,9 @@
 
 __branch 26.1__
 
+## Unreleased
+- Fixed dragging a stack over two or more slots in the Endless Inventory menu creating extra items.
+
 ## 1.1.4
 - Fixed attached Endless Inventory pages losing mouse-wheel input when the host menu also contains a scrollable component.
 - Fixed attached page scroll hit testing to use page-relative mouse coordinates.
